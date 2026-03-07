@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: binarycalculator
-        image: <repo-path>/binarycalculator
+        image: northamerica-northeast2-docker.pkg.dev/lab3part1-softqualityandpm/sofe3980u2/binarycalculator
         ports:
         - containerPort: 8080
